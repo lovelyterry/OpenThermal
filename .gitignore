@@ -1,0 +1,8 @@
+# 二进制安装包统一托管至 GitHub Releases，不写入 Git 提交树
+OpenThermal-*
+*.exe
+*.dmg
+*.deb
+*.rpm
+*.apk
+*.ipa
